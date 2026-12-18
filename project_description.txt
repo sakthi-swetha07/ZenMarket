@@ -1,0 +1,55 @@
+PROJECT TITLE: E-Commerce Website
+
+PROJECT OVERVIEW: This project is an online shopping website that allows customers to browse, search, and purchase products through an easy-to-use web interface.
+
+The main goal of this website is to provide a convenient and user-friendly online shopping experience.
+
+OBJECTIVES:
+
+Create a responsive and attractive shopping website.
+Display products with images, prices, and descriptions.
+Allow users to search and filter products.
+Provide a shopping cart to manage selected products.
+Make the checkout process simple and convenient.
+Provide user registration and login functionality.
+
+MAIN FEATURES:
+
+HOME PAGE
+Attractive homepage design.
+Featured products.
+Product categories.
+Special offers and discounts.
+PRODUCT PAGE
+Display product images.
+Show product names, prices, and descriptions.
+Search and filter products.
+View individual product details.
+USER AUTHENTICATION
+User registration.
+User login and logout.
+User profile management.
+SHOPPING CART
+Add products to cart.
+Remove products from cart.
+Update product quantities.
+Calculate the total price.
+CHECKOUT
+Enter delivery information.
+Review order details.
+Confirm purchases.
+ADMIN PANEL
+Add new products.
+Update product information.
+Delete products.
+Manage customer orders.
+
+TECHNOLOGIES:
+
+Frontend: HTML, CSS, JavaScript
+Backend: To be decided
+Database: To be decided
+
+EXPECTED OUTCOME: The final product will be a responsive e-commerce website where customers can explore products, add items to their shopping cart, and place orders.
+
+PROJECT STATUS: Planning Stage
